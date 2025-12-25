@@ -1,0 +1,15 @@
+python-telegram-bot
+langchain
+langchain-community
+langchain-core
+langgraph
+langchain-ollama
+ollama
+tavily-python
+httpx
+aiosqlite
+python-dotenv
+asteval
+requests
+python-json-logger
+aiohttp
